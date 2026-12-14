@@ -24,3 +24,14 @@ dt{font-weight:700;color:#0b3d6b} dd{margin:0}
 .tag.visit{background:#e3f4ea} .tag.social{background:#fdecc8}
 iframe{border:1px solid #ddd;border-radius:6px}
 @media(max-width:600px){.time{display:block}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{border:1px solid #ddd;border-radius:10px;padding:1.2rem;text-align:center;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.card img,.avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;margin:0 auto .6rem;display:block}
+.avatar{background:#0b3d6b;color:#fff;font-size:2rem;line-height:120px;font-weight:600}
+.card h3{margin:.2rem 0}
+.aff{color:#1b7f79;font-weight:600;margin:0 0 .5rem}
+.bio{font-size:.9rem;color:#444}
+.card h4{margin:.8rem 0 .2rem;color:#0b3d6b}
+.when{font-size:.8rem;color:#777;margin:0 0 .4rem}
+.card details{text-align:left;font-size:.9rem}
+.card summary{cursor:pointer;color:#0b3d6b;font-weight:600}
