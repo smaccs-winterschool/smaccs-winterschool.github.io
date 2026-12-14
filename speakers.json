@@ -1,0 +1,20 @@
+[
+ {
+  "name": "Aude Robert",
+  "affiliation": "City of Brussels",
+  "photo": "photos/aude-robert-016.jpg",
+  "bio": "Aude Robert is the Smart City Coordinator for the City of Brussels, where she leads the city's Digital Twin programme alongside her team. She oversees its strategic development, from defining the roadmap and managing the budget to translating user needs into technical requirements. She also plays a key role in fostering collaboration and building a dynamic ecosystem of stakeholders around the project.",
+  "talk": "From Urban Data to Smarter, Climate-Resilient Cities",
+  "abstract": "How can Local Digital Twins help cities address urban challenges and plan for a more sustainable future? This session will introduce the concept of Local Digital Twins, their key components, and their potential to support urban planning and decision-making, with a particular focus on mitigating urban heat island effects. Through the experience of the City of Brussels, participants will discover the project's objectives, development process, challenges, lessons learned, and upcoming milestones.",
+  "when": "Day TBC"
+ },
+ {
+  "name": "Frédéric John",
+  "affiliation": "University of Mons, D-Carbonize",
+  "photo": "photos/frederic-john.jpg",
+  "bio": "…",
+  "talk": "Climate Fresk workshop",
+  "abstract": "Frédéric JOhn will animate a climate fresk",
+  "when": "Day TBC"
+ }
+]
