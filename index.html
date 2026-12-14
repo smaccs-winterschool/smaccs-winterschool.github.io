@@ -84,13 +84,14 @@ fetch('programme.json').then(r=>r.json()).then(d=>{
 fetch('speakers.json').then(r=>r.json()).then(list=>{
   document.getElementById('spk').innerHTML=list.map(s=>`
     <article class="card">
-      ${s.photo?`<img src="${esc(s.photo)}" alt="Photo of ${esc(s.name)}" loading="lazy">`
+      ${s.photo?`<img src="${esc(s.photo)}" alt="Photo of ${esc(s.name)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;avatar&quot;>${esc(initials(s.name))}</div>'">`
                :`<div class="avatar">${esc(initials(s.name))}</div>`}
       <h3>${esc(s.name)}</h3><p class="aff">${esc(s.affiliation)}</p>
-      <p class="bio">${esc(s.bio)}</p><h4>${esc(s.talk)}</h4>
-      <p class="when">${esc(s.when)}</p>
-      <details><summary>Abstract</summary><p>${esc(s.abstract)}</p></details>
+      ${s.talk?`<h4>${esc(s.talk)}</h4>`:''}
+      ${s.when?`<p class="when">${esc(s.when)}</p>`:''}
+      ${s.bio?`<details><summary>Bio</summary><p>${esc(s.bio)}</p></details>`:''}
+      ${s.abstract?`<details><summary>Abstract</summary><p>${esc(s.abstract)}</p></details>`:''}
     </article>`).join('');
-}).catch(e=>console.error(e));
+}).catch(e=>{document.getElementById('spk').textContent='Error: '+e.message;console.error(e)});
 </script>
 </body></html>
