@@ -16,17 +16,5 @@
   {"day":"Day 4","date":"Thursday 28 January","sessions":[
     {"time":"Morning","title":"Seminars and Alumni testimonies (TBC)","type":"Seminar"}
   ]}
- ],
- "speakers": [
-  "Aude Robert (City of Brussels)",
-  "Speaker from ENGIE Laborelec",
-  "Prof Frédéric John (D-Carbonize/UMONS)",
-  "Dr Julien Allard (UMONS) / Noé Diffels (UMONS-ULiège) , ",
-  "Dr Alexandra Mallah (Laboratoire de Recherche Sociétés et Humanités, Université Polytechnique Hauts de France)",
-  "Dr Pietro Favaro (SMACCs alumnus, SPF Economie)",
-  "Prof Sinan Kufeoglu (UWASA)",
-  "Speaker from EHU",
-  "Speaker from IHU",
-  "Speaker from the Smart City Institute of University of Liège"
  ]
 }
