@@ -2,7 +2,10 @@
 body{font-family:system-ui,sans-serif;margin:0;line-height:1.6;color:#1b1b1b}
 section,footer{max-width:900px;margin:auto;padding:2rem 1rem}
 footer{text-align:center;border-top:1px solid #ddd;font-size:.9rem}
-.hero{background:linear-gradient(135deg,#0b3d6b,#1b7f79);color:#fff;text-align:center;padding:4.5rem 1rem}
+.hero{
+  background:linear-gradient(rgba(11,61,107,.70),rgba(11,61,107,.55)),url('hero.jpg') center 40%/cover no-repeat;
+  color:#fff;text-align:center;padding:6rem 1rem;
+  text-shadow:0 2px 6px rgba(0,0,0,.45)}
 .hero h1{margin:0 0 .5rem;font-size:2.4rem}
 .meta{font-size:1.15rem}
 .btn{display:inline-block;background:#f2b705;color:#000;padding:.7rem 1.3rem;border-radius:6px;text-decoration:none;margin:.3rem;font-weight:600}
