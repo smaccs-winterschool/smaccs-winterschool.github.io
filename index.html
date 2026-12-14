@@ -70,7 +70,6 @@ All participants (SMACCs students and staff, speakers, and non-SMACCs participan
 <a href="mailto:smaccs@umons.ac.be">smaccs@umons.ac.be</a></footer>
 
 <script>
-<script>
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const initials=n=>n.split(' ').map(w=>w[0]).join('').slice(0,2);
 
@@ -93,6 +92,5 @@ fetch('speakers.json').then(r=>r.json()).then(list=>{
       <details><summary>Abstract</summary><p>${esc(s.abstract)}</p></details>
     </article>`).join('');
 }).catch(e=>console.error(e));
-</script>
 </script>
 </body></html>
