@@ -70,26 +70,29 @@ All participants (SMACCs students and staff, speakers, and non-SMACCs participan
 <a href="mailto:smaccs@umons.ac.be">smaccs@umons.ac.be</a></footer>
 
 <script>
+<script>
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const initials=n=>n.split(' ').map(w=>w[0]).join('').slice(0,2);
+
 fetch('programme.json').then(r=>r.json()).then(d=>{
   document.getElementById('prog').innerHTML=d.days.map(j=>
-    `<article class="day"><h3>${j.day} · ${j.date}</h3><ul>`+
-    j.sessions.map(s=>`<li><span class="time">${s.time}</span> ${s.title}
-      <span class="tag ${s.type.toLowerCase()}">${s.type}</span></li>`).join('')+`</ul></article>`).join('');
-  fetch('speakers.json').then(r=>r.json()).then(list=>{
-  const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const initials=n=>n.split(' ').map(w=>w[0]).join('').slice(0,2);
+    `<article class="day"><h3>${esc(j.day)} · ${esc(j.date)}</h3><ul>`+
+    j.sessions.map(s=>`<li><span class="time">${esc(s.time)}</span> ${esc(s.title)}
+      <span class="tag ${esc(s.type).toLowerCase()}">${esc(s.type)}</span></li>`).join('')+
+    `</ul></article>`).join('');
+}).catch(e=>{document.getElementById('prog').textContent='Programme unavailable.';console.error(e)});
+
+fetch('speakers.json').then(r=>r.json()).then(list=>{
   document.getElementById('spk').innerHTML=list.map(s=>`
     <article class="card">
-      ${s.photo
-        ? `<img src="${esc(s.photo)}" alt="Photo of ${esc(s.name)}" loading="lazy">`
-        : `<div class="avatar">${esc(initials(s.name))}</div>`}
-      <h3>${esc(s.name)}</h3>
-      <p class="aff">${esc(s.affiliation)}</p>
-      <p class="bio">${esc(s.bio)}</p>
-      <h4>${esc(s.talk)}</h4>
+      ${s.photo?`<img src="${esc(s.photo)}" alt="Photo of ${esc(s.name)}" loading="lazy">`
+               :`<div class="avatar">${esc(initials(s.name))}</div>`}
+      <h3>${esc(s.name)}</h3><p class="aff">${esc(s.affiliation)}</p>
+      <p class="bio">${esc(s.bio)}</p><h4>${esc(s.talk)}</h4>
       <p class="when">${esc(s.when)}</p>
       <details><summary>Abstract</summary><p>${esc(s.abstract)}</p></details>
     </article>`).join('');
-});
+}).catch(e=>console.error(e));
+</script>
 </script>
 </body></html>
