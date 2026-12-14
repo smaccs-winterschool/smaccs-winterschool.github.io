@@ -75,7 +75,21 @@ fetch('programme.json').then(r=>r.json()).then(d=>{
     `<article class="day"><h3>${j.day} · ${j.date}</h3><ul>`+
     j.sessions.map(s=>`<li><span class="time">${s.time}</span> ${s.title}
       <span class="tag ${s.type.toLowerCase()}">${s.type}</span></li>`).join('')+`</ul></article>`).join('');
-  document.getElementById('spk').innerHTML=d.speakers.map(s=>`<li>${s}</li>`).join('');
+  fetch('speakers.json').then(r=>r.json()).then(list=>{
+  const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const initials=n=>n.split(' ').map(w=>w[0]).join('').slice(0,2);
+  document.getElementById('spk').innerHTML=list.map(s=>`
+    <article class="card">
+      ${s.photo
+        ? `<img src="${esc(s.photo)}" alt="Photo of ${esc(s.name)}" loading="lazy">`
+        : `<div class="avatar">${esc(initials(s.name))}</div>`}
+      <h3>${esc(s.name)}</h3>
+      <p class="aff">${esc(s.affiliation)}</p>
+      <p class="bio">${esc(s.bio)}</p>
+      <h4>${esc(s.talk)}</h4>
+      <p class="when">${esc(s.when)}</p>
+      <details><summary>Abstract</summary><p>${esc(s.abstract)}</p></details>
+    </article>`).join('');
 });
 </script>
 </body></html>
