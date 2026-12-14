@@ -30,9 +30,8 @@ iframe{border:1px solid #ddd;border-radius:6px}
 .avatar{background:#0b3d6b;color:#fff;font-size:2rem;line-height:120px;font-weight:600}
 .card h3{margin:.2rem 0}
 .aff{color:#1b7f79;font-weight:600;margin:0 0 .5rem}
-.bio{font-size:.9rem;color:#444}
-.bio{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .card h4{margin:.8rem 0 .2rem;color:#0b3d6b}
 .when{font-size:.8rem;color:#777;margin:0 0 .4rem}
-.card details{text-align:left;font-size:.9rem}
+.card details{text-align:left;font-size:.9rem;margin-top:.5rem;border-top:1px solid #eee;padding-top:.4rem}
 .card summary{cursor:pointer;color:#0b3d6b;font-weight:600}
+.card details p{margin:.5rem 0 0;color:#444}
