@@ -39,10 +39,10 @@
   {
   "name": "Christos Berberidis",
   "affiliation": "International Hellenic University",
-  "photo": "",
-  "bio": "",
+  "photo": "christos-berberidis.jpeg",
+  "bio": "Dr. Christos Berberidis is Laboratory Teaching Faculty at the International Hellenic University (Thessaloniki, Greece), where he teaches Natural Language Processing and Text Mining, Python for Data Science, Databases, and Data Mining labs, and serves as SMACCs Deputy Scientific Coordinator for IHU. He holds a PhD in Knowledge Discovery from Data (Aristotle University of Thessaloniki, Greece) and an MSc in Information Systems Engineering (UMIST, Manchester, UK). He has led and participated in numerous EU- and nationally funded R&D projects and worked as a visiting researcher at Purdue University (US). He has published over 20 articles in peer-reviewed journals and conference proceedings, and his work has received more than 1,700 citations.",
   "talk": "From Chatbots to Grounded Civic Intelligence: LLMs, NLP, and RAG for Smart Cities",
-  "abstract": "",
+  "abstract": "Large Language Models (LLMs) have changed how we access and process information, but applying them directly to urban planning and public administration creates obvious problems around accuracy, source traceability, and trust. This lecture looks at what it takes to move beyond general-purpose chatbots toward reliable, domain-grounded AI tools for smart cities. After reviewing the fundamentals of Natural Language Processing (NLP), how LLMs generate text, and why they fabricate facts, we will survey several practical applications of these technologies in urban mobility, policy, and infrastructure. The session then explores Retrieval-Augmented Generation (RAG) as a straightforward way to anchor model outputs in verified local documents, discussing both its practical implementation and its relevance to smart city research.",
   "when": "Day TBC"
  },
  
